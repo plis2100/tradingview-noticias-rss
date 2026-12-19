@@ -5,869 +5,900 @@
     <link>https://es.tradingview.com/news/</link>
     <description>Todas las noticias públicas mostradas por TradingView España, sin filtros por empresa, mercado, activo o proveedor.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:47:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:54:48 +0000</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/tradingview-noticias-rss/main/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>hace 2 horas TradingView Datos clave: Cintas eleva sus proyecciones; UBS y Wells Fargo suben sus precios objetivo; RBC reitera su recomendación</title>
+      <title>hace 2 horas Reuters Taiwán investigará a las empresas incluidas en la nueva lista negra tecnológica de EEUU</title>
+      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L8N47U01M:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L8N47U01M:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L8N47U01M:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Aave recibe una propuesta sobre la deuda de Kelp, planea cubrir el déficit y su DAO compró 5,760 ETH</title>
+      <link>https://es.tradingview.com/news/tradingview:2b3ff2de3806d:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:2b3ff2de3806d:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:2b3ff2de3806d:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Hooke de BNB incorpora verificaciones poscuánticas y el lanzamiento del estándar CAS20 está previsto para el 19 de diciembre de 2026</title>
+      <link>https://es.tradingview.com/news/tradingview:617e457c78c3b:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:617e457c78c3b:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:617e457c78c3b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: La tesorería de Arbitrum DAO obtuvo $7.4 millones en el tercer trimestre; Standard Chartered mantuvo su visión alcista</title>
+      <link>https://es.tradingview.com/news/tradingview:e851e7756fe44:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:e851e7756fe44:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:e851e7756fe44:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Los ETF de Bitcoin avanzan; regresan las salidas semanales; MARA vende BTC y paga préstamos</title>
+      <link>https://es.tradingview.com/news/tradingview:d014a9ec76c00:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:d014a9ec76c00:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:d014a9ec76c00:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Los ETF de Ethereum vuelven a registrar entradas, las posiciones cortas impulsan el repunte y la fundación busca protección cuántica</title>
+      <link>https://es.tradingview.com/news/tradingview:404c16eebcf32:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:404c16eebcf32:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:404c16eebcf32:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Los ETF de XRP pierden $36.12 millones; una enmienda supera el 80%; Evernorth posee más de 500 millones</title>
+      <link>https://es.tradingview.com/news/tradingview:14daf5adf69ed:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:14daf5adf69ed:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:14daf5adf69ed:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Los bloques de Bittensor usan ML-DSA; las claves de validadores pasan a ser poscuánticas y el uso de billeteras parece bajo</title>
+      <link>https://es.tradingview.com/news/tradingview:75cf29f71b358:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:75cf29f71b358:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:75cf29f71b358:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Los validadores 0x02 respaldan la mitad del TVL de Lido; se propone cubrir unos 2,038 ETH en costos de rescate</title>
+      <link>https://es.tradingview.com/news/tradingview:5e7dae1134536:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:5e7dae1134536:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:5e7dae1134536:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: SOL Strategies vendió 69,000 SOL de Solana; los ETF al contado no registraron flujos netos desde el lunes</title>
+      <link>https://es.tradingview.com/news/tradingview:7da61de91a826:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:7da61de91a826:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:7da61de91a826:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Stellar es designada cadena de bloques de un fondo; MoneyGram firma una transacción resistente a la computación cuántica y Stellar prevé incorporar firmas poscuánticas en 2027</title>
+      <link>https://es.tradingview.com/news/tradingview:18d1a3d3a7739:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:18d1a3d3a7739:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:18d1a3d3a7739:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: The Sandbox apunta a lanzar su aplicación en febrero de 2027 y planea incorporar la creación de juegos con IA en Studio</title>
+      <link>https://es.tradingview.com/news/tradingview:90cffcee33d76:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:90cffcee33d76:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:90cffcee33d76:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: USDC recibe la aprobación de ICE como garantía; Canton incorpora USDC nativo; pagos transfronterizos en USDC</title>
+      <link>https://es.tradingview.com/news/tradingview:3380fea3803ea:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:3380fea3803ea:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:3380fea3803ea:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 3 horas TradingView Datos clave: Zcash incorporó firmas poscuánticas; los ETF de ZEC captaron $1.5848 millones</title>
+      <link>https://es.tradingview.com/news/tradingview:0fbebe63e7a6a:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:0fbebe63e7a6a:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:0fbebe63e7a6a:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 5 horas Invezz Previsión cripto de Citi para 2027: Bitcoin, Ethereum y ETF</title>
+      <link>https://es.tradingview.com/news/invezz:fc5f6549909cd:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/invezz:fc5f6549909cd:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:fc5f6549909cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 7 horas TradingView Datos clave: Bouygues Telecom firma un acuerdo de €20.35 mil millones por SFR y NEXEN-EPR2 firma un contrato de unos €12 mil millones con EDF</title>
+      <link>https://es.tradingview.com/news/tradingview:255d4b2612941:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:255d4b2612941:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:255d4b2612941:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 7 horas TradingView Datos clave: Cintas eleva sus proyecciones; UBS y Wells Fargo suben sus precios objetivo; RBC reitera su recomendación</title>
       <link>https://es.tradingview.com/news/tradingview:033e58085fc13:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:033e58085fc13:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:033e58085fc13:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: D-Wave vende un sistema cuántico de puertas por $15 millones y obtiene una subvención de $1.6 millones de la NSF</title>
-      <link>https://es.tradingview.com/news/tradingview:56953053f5f61:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:56953053f5f61:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:56953053f5f61:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: Fortinet subió un 8.76%; Wells Fargo mantuvo su calificación de infraponderar y elevó el precio objetivo a $145</title>
-      <link>https://es.tradingview.com/news/tradingview:3b8fa4023e73f:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:3b8fa4023e73f:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:3b8fa4023e73f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: Instan a STUB a retirar los cambios en el arbitraje; las condiciones añaden una tarifa de $225 y una espera de 90 días</title>
-      <link>https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: JPMorgan prevé costos de $116 mil millones a $117 mil millones, apunta a implantar cifrado en julio de 2027 y planea una venta en Rusia</title>
-      <link>https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: La cotización condicional de DARE exige captar capital para 2026 y cumplir el precio mínimo de $1 para 2027</title>
-      <link>https://es.tradingview.com/news/tradingview:160cdde989c1a:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:160cdde989c1a:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:160cdde989c1a:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: Las ventas de Broadcom aumentan un 97% y las de chips de IA un 245%; divergen los precios objetivo y los chips personalizados ganan cuota</title>
-      <link>https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: Los ingresos de Qualcomm por teléfonos móviles cayeron un 26% y el EPS ajustado bajó un 28%; la empresa anunció recortes de empleo</title>
-      <link>https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas TradingView Datos clave: Los ingresos de SCWO suben un 83%; el pedido de Garney y la entrega a OC San dan lugar a sendas facturas</title>
-      <link>https://es.tradingview.com/news/tradingview:0368450c20f4d:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:0368450c20f4d:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:0368450c20f4d:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Actividad corporativa ﻿ ﻿</title>
       <link>https://es.tradingview.com/news/corporate-activity/all/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/corporate-activity/all/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/corporate-activity/all/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 3 horas TradingView Aegon Ltd. New York Registry Shares: precio objetivo a 12 meses baja a $9.09; potencial subida del 11%</title>
+      <title>hace 8 horas TradingView Aegon Ltd. New York Registry Shares: precio objetivo a 12 meses baja a $9.09; potencial subida del 11%</title>
       <link>https://es.tradingview.com/news/tradingview:34d08eec4af5d:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:34d08eec4af5d:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:34d08eec4af5d:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 3 horas TradingView BioAge Labs, Inc.: precio objetivo a 12 meses baja a $25.5; potencial subida del 311%</title>
+      <title>hace 8 horas TradingView BioAge Labs, Inc.: precio objetivo a 12 meses baja a $25.5; potencial subida del 311%</title>
       <link>https://es.tradingview.com/news/tradingview:aed7b18d62db9:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:aed7b18d62db9:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:aed7b18d62db9:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 3 horas TradingView Birkenstock Holding plc: precio objetivo a 12 meses baja a $33.86; potencial subida del 30%</title>
+      <title>hace 8 horas TradingView Birkenstock Holding plc: precio objetivo a 12 meses baja a $33.86; potencial subida del 30%</title>
       <link>https://es.tradingview.com/news/tradingview:a1755bfeeb158:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:a1755bfeeb158:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:a1755bfeeb158:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 3 horas TradingView Moderna, Inc.: precio objetivo a 12 meses sube a $167.11; potencial bajada del 31%</title>
+      <title>hace 8 horas TradingView Moderna, Inc.: precio objetivo a 12 meses sube a $167.11; potencial bajada del 31%</title>
       <link>https://es.tradingview.com/news/tradingview:42c0749be0c9b:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:42c0749be0c9b:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:42c0749be0c9b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 3 horas TradingView Trip.com Group Limited: precio objetivo a 12 meses baja a $55.47; potencial subida del 31%</title>
+      <title>hace 8 horas TradingView Trip.com Group Limited: precio objetivo a 12 meses baja a $55.47; potencial subida del 31%</title>
       <link>https://es.tradingview.com/news/tradingview:a81a5360b0daf:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:a81a5360b0daf:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:a81a5360b0daf:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 4 horas El Economista ING reducirá cuota en hipotecas ante una "competencia muy agresiva" y pone el foco en empresas para posibles compras</title>
+      <title>hace 9 horas El Economista ING reducirá cuota en hipotecas ante una "competencia muy agresiva" y pone el foco en empresas para posibles compras</title>
       <link>https://es.tradingview.com/news/moodys:271799d1d98b0:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/moodys:271799d1d98b0:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:271799d1d98b0:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 6 horas Cinco Dias ING abre la guerra por el ahorro en España: “El modelo donde la gente gana un tipo de interés cero no es bueno”</title>
+      <title>hace 11 horas Cinco Dias ING abre la guerra por el ahorro en España: “El modelo donde la gente gana un tipo de interés cero no es bueno”</title>
       <link>https://es.tradingview.com/news/moodys:b453411971a05:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/moodys:b453411971a05:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:b453411971a05:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 7 horas Reuters Anthropic amplía las medidas de seguridad de Claude en la investigación sobre IA</title>
+      <title>hace 12 horas Reuters Anthropic amplía las medidas de seguridad de Claude en la investigación sobre IA</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00R:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00R:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00R:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 8 horas TradingView Hansoh Pharma International obtiene derechos para designar miembros del consejo de Avere Therapeutics con una participación del 29.75%</title>
+      <title>hace 13 horas TradingView Hansoh Pharma International obtiene derechos para designar miembros del consejo de Avere Therapeutics con una participación del 29.75%</title>
       <link>https://es.tradingview.com/news/tradingview:3ae2d09cdd670:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:3ae2d09cdd670:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:3ae2d09cdd670:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 8 horas TradingView Burnham Holdings, Inc. (BURCA) pagará $7.1 millones en virtud de un acuerdo preliminar</title>
+      <title>hace 13 horas TradingView Burnham Holdings, Inc. (BURCA) pagará $7.1 millones en virtud de un acuerdo preliminar</title>
       <link>https://es.tradingview.com/news/tradingview:f1544e4d2a6d4:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:f1544e4d2a6d4:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:f1544e4d2a6d4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 8 horas TradingView Eric Sunghee Kang se incorpora a la dirección de Liminatus Pharma con una participación del 7.7%</title>
+      <title>hace 13 horas TradingView Eric Sunghee Kang se incorpora a la dirección de Liminatus Pharma con una participación del 7.7%</title>
       <link>https://es.tradingview.com/news/tradingview:59eff8f3724ea:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:59eff8f3724ea:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:59eff8f3724ea:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 8 horas Reuters Anthropic amplía las medidas de seguridad de Claude para bloquear la investigación sobre el preentrenamiento</title>
+      <title>hace 13 horas Reuters Anthropic amplía las medidas de seguridad de Claude para bloquear la investigación sobre el preentrenamiento</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00I:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00I:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00I:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 8 horas TradingView Un accionista del 10% de Delta Air Lines compró acciones por más de $308 millones</title>
+      <title>hace 14 horas TradingView Un accionista del 10% de Delta Air Lines compró acciones por más de $308 millones</title>
       <link>https://es.tradingview.com/news/tradingview:fdcae7108fdcf:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:fdcae7108fdcf:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:fdcae7108fdcf:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas TradingView El tráfico de Corporación América Airports S.A. (CAAP) cayó un 1.6% interanual en noviembre</title>
+      <title>hace 14 horas TradingView El tráfico de Corporación América Airports S.A. (CAAP) cayó un 1.6% interanual en noviembre</title>
       <link>https://es.tradingview.com/news/tradingview:4497a5578f33c:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:4497a5578f33c:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:4497a5578f33c:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas TradingView El presidente ejecutivo de Universal Insurance vendió acciones por más de $892 mil</title>
+      <title>hace 14 horas TradingView El presidente ejecutivo de Universal Insurance vendió acciones por más de $892 mil</title>
       <link>https://es.tradingview.com/news/tradingview:af82e230df501:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:af82e230df501:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:af82e230df501:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas Reuters La aerolínea vietnamita Vietjet recibirá 14 nuevos aviones de Airbus y Boeing en dos semanas</title>
+      <title>hace 14 horas Reuters La aerolínea vietnamita Vietjet recibirá 14 nuevos aviones de Airbus y Boeing en dos semanas</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00D:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00D:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U00D:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas TradingView TotalEnergies (TTE) acuerda desarrollar tres unidades de licuefacción de GNL de 6 millones de toneladas anuales cada una</title>
+      <title>hace 14 horas TradingView TotalEnergies (TTE) acuerda desarrollar tres unidades de licuefacción de GNL de 6 millones de toneladas anuales cada una</title>
       <link>https://es.tradingview.com/news/tradingview:28094b6a443f7:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:28094b6a443f7:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:28094b6a443f7:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas TradingView Wescan Goldfields Inc. (WGF) otorga 2.45 millones de opciones a $0.08 por acción</title>
+      <title>hace 14 horas TradingView Wescan Goldfields Inc. (WGF) otorga 2.45 millones de opciones a $0.08 por acción</title>
       <link>https://es.tradingview.com/news/tradingview:6abe07c138eb6:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:6abe07c138eb6:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:6abe07c138eb6:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas TradingView Un accionista con el 10% de BlackRock TCP Capital compró acciones por más de $1.1 millones</title>
+      <title>hace 14 horas TradingView Un accionista con el 10% de BlackRock TCP Capital compró acciones por más de $1.1 millones</title>
       <link>https://es.tradingview.com/news/tradingview:ff8ba1a8bd5d1:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:ff8ba1a8bd5d1:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:ff8ba1a8bd5d1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas TradingView Hansa Biopharma AB (HNSA) recibirá €5 millones tras la validación de la solicitud de Idefirix por la EMA</title>
+      <title>hace 15 horas TradingView Hansa Biopharma AB (HNSA) recibirá €5 millones tras la validación de la solicitud de Idefirix por la EMA</title>
       <link>https://es.tradingview.com/news/tradingview:55b879a918e0d:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:55b879a918e0d:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:55b879a918e0d:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas TradingView Un accionista con el 10% de BNY Mellon Strategic Municipals compró acciones por más de $801 mil</title>
+      <title>hace 15 horas TradingView Un accionista con el 10% de BNY Mellon Strategic Municipals compró acciones por más de $801 mil</title>
       <link>https://es.tradingview.com/news/tradingview:34f283a10f20c:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:34f283a10f20c:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:34f283a10f20c:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas TradingView El CEO de X-Energy vendió acciones por más de $2.9 millones</title>
+      <title>hace 15 horas TradingView El CEO de X-Energy vendió acciones por más de $2.9 millones</title>
       <link>https://es.tradingview.com/news/tradingview:99e45bb9fcc12:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:99e45bb9fcc12:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:99e45bb9fcc12:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas TradingView La directora financiera de Via Transportation vendió acciones por más de $1.8 millones</title>
+      <title>hace 15 horas TradingView La directora financiera de Via Transportation vendió acciones por más de $1.8 millones</title>
       <link>https://es.tradingview.com/news/tradingview:a839ad26d9a95:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:a839ad26d9a95:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:a839ad26d9a95:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas TradingView Un accionista con el 10% de Mexico Fund compró acciones por más de $973 mil</title>
+      <title>hace 15 horas TradingView Un accionista con el 10% de Mexico Fund compró acciones por más de $973 mil</title>
       <link>https://es.tradingview.com/news/tradingview:77c546c3e46fc:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:77c546c3e46fc:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:77c546c3e46fc:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas TradingView Un accionista del 10% de BNY Mellon Strategic Municipal Bond Fund compró acciones por más de $1.1 millones</title>
+      <title>hace 16 horas TradingView Un accionista del 10% de BNY Mellon Strategic Municipal Bond Fund compró acciones por más de $1.1 millones</title>
       <link>https://es.tradingview.com/news/tradingview:fc5f64098ad73:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:fc5f64098ad73:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:fc5f64098ad73:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas TradingView Un consejero de SBA Communications vendió acciones por más de $9 millones</title>
+      <title>hace 16 horas TradingView Un consejero de SBA Communications vendió acciones por más de $9 millones</title>
       <link>https://es.tradingview.com/news/tradingview:b07c742c8949f:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:b07c742c8949f:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:b07c742c8949f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas TradingView Un consejero de Hyperliquid Strategies vendió acciones por más de $1.5 millones</title>
+      <title>hace 16 horas TradingView Un consejero de Hyperliquid Strategies vendió acciones por más de $1.5 millones</title>
       <link>https://es.tradingview.com/news/tradingview:50b1b2203e1d0:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:50b1b2203e1d0:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:50b1b2203e1d0:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas TradingView El presidente de Agilon Health vendió acciones por más de $1.1 millones</title>
-      <link>https://es.tradingview.com/news/tradingview:593c30c176be3:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:593c30c176be3:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:593c30c176be3:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 12 horas Cointelegraph Binance restringe las transacciones de KuCoin tras las sanciones de la UE</title>
+      <title>hace 17 horas Cointelegraph Binance restringe las transacciones de KuCoin tras las sanciones de la UE</title>
       <link>https://es.tradingview.com/news/cointelegraph:d59d1897209cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:d59d1897209cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:d59d1897209cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 12 horas Cointelegraph Esto es lo que ocurrió hoy en el mundo cripto</title>
+      <title>hace 17 horas Cointelegraph Esto es lo que ocurrió hoy en el mundo cripto</title>
       <link>https://es.tradingview.com/news/cointelegraph:8ad42b5c609cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:8ad42b5c609cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:8ad42b5c609cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Cointelegraph Bittensor actualiza sus firmas resistentes a la computación cuántica con un «interruptor de emergencia»</title>
+      <title>hace 18 horas Cointelegraph Bittensor actualiza sus firmas resistentes a la computación cuántica con un «interruptor de emergencia»</title>
       <link>https://es.tradingview.com/news/cointelegraph:b7e299e4b09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:b7e299e4b09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:b7e299e4b09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Cointelegraph Texas adopta nuevas tarifas de la red eléctrica para los mineros de Bitcoin y los centros de datos de IA</title>
+      <title>hace 18 horas Cointelegraph Texas adopta nuevas tarifas de la red eléctrica para los mineros de Bitcoin y los centros de datos de IA</title>
       <link>https://es.tradingview.com/news/cointelegraph:d81811d7a09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:d81811d7a09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:d81811d7a09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Cointelegraph El personal de la SEC concede alivio a Bullish y Equiniti para la tokenización de acciones</title>
+      <title>hace 19 horas Cointelegraph El personal de la SEC concede alivio a Bullish y Equiniti para la tokenización de acciones</title>
       <link>https://es.tradingview.com/news/cointelegraph:987cf720d09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:987cf720d09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:987cf720d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 16 horas Europa Press El bitcoin se estanca en el entorno de los 45.000 dólares y pierde alrededor de un 50% de su valor este año</title>
+      <title>hace 21 horas Europa Press El bitcoin se estanca en el entorno de los 45.000 dólares y pierde alrededor de un 50% de su valor este año</title>
       <link>https://es.tradingview.com/news/europapress:463f66a7909cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/europapress:463f66a7909cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:463f66a7909cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 19 horas TradingView SoFi Technologies, Inc. (SOFI) se asocia con EDX para negociar criptomonedas y una moneda estable</title>
+      <title>ayer TradingView SoFi Technologies, Inc. (SOFI) se asocia con EDX para negociar criptomonedas y una moneda estable</title>
       <link>https://es.tradingview.com/news/tradingview:e3cbf80b5fa63:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:e3cbf80b5fa63:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:e3cbf80b5fa63:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 20 horas Cointelegraph Bitget obtiene licencia en Dubái para operar con criptoactivos al contado y con margen</title>
+      <title>ayer Cointelegraph Bitget obtiene licencia en Dubái para operar con criptoactivos al contado y con margen</title>
       <link>https://es.tradingview.com/news/cointelegraph:804662b4c09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:804662b4c09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:804662b4c09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 20 horas Cointelegraph World Liberty Financial acepta pagar USD 36.500 en costos legales de Justin Sun</title>
+      <title>ayer Cointelegraph World Liberty Financial acepta pagar USD 36.500 en costos legales de Justin Sun</title>
       <link>https://es.tradingview.com/news/cointelegraph:132e8b78d09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:132e8b78d09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:132e8b78d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Cointelegraph Aave sopesa una contribución de 53 millones de dólares de su tesorería para saldar la deuda de Kelp en Ethereum</title>
       <link>https://es.tradingview.com/news/cointelegraph:fc1365b1609cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:fc1365b1609cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:fc1365b1609cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Reuters El bitcóin se mantendría débil el próximo año tras un doloroso 2026</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Q4:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Q4:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Q4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Beincrypto World Liberty, respaldada por Trump, cubrirá los gastos legales de Justin Sun tras una revelación tardía en Emiratos Árabes Unidos</title>
       <link>https://es.tradingview.com/news/beincrypto:a751d224409cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/beincrypto:a751d224409cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/beincrypto:a751d224409cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Cointelegraph OKX atribuye a los derivados regulados su aumento del volumen en Europa</title>
       <link>https://es.tradingview.com/news/cointelegraph:ec5d34ab609cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:ec5d34ab609cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:ec5d34ab609cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Estrategias de Inversión Solana sube tras adelantar su actualización post cuántica</title>
       <link>https://es.tradingview.com/news/estrategiasdeinversion:a1cf1c5df09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/estrategiasdeinversion:a1cf1c5df09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/estrategiasdeinversion:a1cf1c5df09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Beincrypto Kevin O'Leary dice que las instituciones ahora temen el riesgo cuántico de Bitcoin: ¿25,000 dólares pronto?</title>
       <link>https://es.tradingview.com/news/beincrypto:70550932209cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/beincrypto:70550932209cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/beincrypto:70550932209cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Cointelegraph Desarrolladores de Bitcoin presentan «Waystone» para proteger BTC del robo cuántico</title>
       <link>https://es.tradingview.com/news/cointelegraph:b6ab830e209cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:b6ab830e209cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:b6ab830e209cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Invezz Por qué repunta Ethereum pese al miedo extremo en el mercado cripto</title>
       <link>https://es.tradingview.com/news/invezz:0492eb46909cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/invezz:0492eb46909cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:0492eb46909cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Invezz Zcash afronta el temido cruce de la muerte pese a un avance cuántico</title>
       <link>https://es.tradingview.com/news/invezz:6066b1ea909cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/invezz:6066b1ea909cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:6066b1ea909cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Invezz Pi Network: por qué esta popular cripto ha perdido 18.000 millones</title>
       <link>https://es.tradingview.com/news/invezz:c47097b7309cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/invezz:c47097b7309cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:c47097b7309cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Invezz XRP, en riesgo por el repunte de las salidas de ETF y el deterioro de XRP Ledger</title>
       <link>https://es.tradingview.com/news/invezz:d8116892309cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/invezz:d8116892309cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:d8116892309cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Cointelegraph Ether recupera el segundo puesto frente a USDT mientras Bitcoin cae por debajo de los 45.000 dólares</title>
       <link>https://es.tradingview.com/news/cointelegraph:5346f8ef709cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:5346f8ef709cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:5346f8ef709cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Invezz Bitcoin emite una señal de recuperación, pero los inversores no se la creen</title>
       <link>https://es.tradingview.com/news/invezz:dc4a65e6809cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/invezz:dc4a65e6809cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/invezz:dc4a65e6809cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Estrategias de Inversión Bitcoin se enfrenta a un muro de compra de 278 millones de dólares</title>
       <link>https://es.tradingview.com/news/estrategiasdeinversion:a0ab11f8c09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/estrategiasdeinversion:a0ab11f8c09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/estrategiasdeinversion:a0ab11f8c09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Beincrypto Balchunas compara la caída del ETF spot de Bitcoin con QQQ en 2002 mientras la Fed sacude las acciones</title>
       <link>https://es.tradingview.com/news/beincrypto:5ab2bde1e09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/beincrypto:5ab2bde1e09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/beincrypto:5ab2bde1e09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Beincrypto Timmer de Fidelity dice que Bitcoin y los bonos han intercambiado lugares en los rendimientos de tres meses</title>
       <link>https://es.tradingview.com/news/beincrypto:ae0e823ce09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/beincrypto:ae0e823ce09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/beincrypto:ae0e823ce09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Cointelegraph Las empresas cripto abogan por la flexibilidad en la actualización cuántica de Ethereum</title>
       <link>https://es.tradingview.com/news/cointelegraph:f42fd1f4309cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:f42fd1f4309cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:f42fd1f4309cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Finanzas.com El bitcoin se hunde un 50% en 2026 y fracasa como activo refugio</title>
       <link>https://es.tradingview.com/news/finanzas:d1201e5f709cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/finanzas:d1201e5f709cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/finanzas:d1201e5f709cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>ayer Beincrypto El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”</title>
+      <title>anteayer Beincrypto El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”</title>
       <link>https://es.tradingview.com/news/beincrypto:5c5cf10e909cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/beincrypto:5c5cf10e909cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/beincrypto:5c5cf10e909cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>ayer Cointelegraph Coinbase se suma a OKX al ofrecer futuros perpetuos a inversores minoristas en Australia</title>
+      <title>anteayer Cointelegraph Coinbase se suma a OKX al ofrecer futuros perpetuos a inversores minoristas en Australia</title>
       <link>https://es.tradingview.com/news/cointelegraph:d3f48757d09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:d3f48757d09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:d3f48757d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>anteayer Cointelegraph Los hackers norcoreanos logran un botín récord de 8.000 millones de dólares; las OPV de IA podrían afectar a las criptomonedas: Asia Express</title>
-      <link>https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 6 horas Cinco Dias El encarecimiento del crédito amenaza las hipotecas por debajo del 3% en 2027</title>
+      <title>hace 11 horas Cinco Dias El encarecimiento del crédito amenaza las hipotecas por debajo del 3% en 2027</title>
       <link>https://es.tradingview.com/news/moodys:36247f14fa629:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/moodys:36247f14fa629:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:36247f14fa629:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 10 horas Reuters Trump afirma que Bessent y Lutnick «han resuelto» la disputa sobre la exportación de chips a China</title>
+      <title>hace 15 horas Reuters Trump afirma que Bessent y Lutnick «han resuelto» la disputa sobre la exportación de chips a China</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U002:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U002:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U002:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Los datos sobre inflación acaparan los titulares en una semana más corta por las fiestas, mientras los inversionistas esperan el «rally de Papá Noel»</title>
+      <title>hace 18 horas Reuters Los datos sobre inflación acaparan los titulares en una semana más corta por las fiestas, mientras los inversionistas esperan el «rally de Papá Noel»</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TZ:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TZ:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TZ:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters Brasil proyecta que la deuda federal aumente hasta un 16% en 2027</title>
+      <title>hace 20 horas Reuters Brasil proyecta que la deuda federal aumente hasta un 16% en 2027</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13M:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13M:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13M:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters El puerto de contenedores de Los Ángeles se dispone a batir el récord de volumen tras la tregua comercial entre EEUU y China</title>
+      <title>hace 20 horas Reuters El puerto de contenedores de Los Ángeles se dispone a batir el récord de volumen tras la tregua comercial entre EEUU y China</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1ML:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1ML:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1ML:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters Balanza comercial de Argentina registra superávit por 3.259 mln dlr en noviembre: INDEC</title>
+      <title>hace 20 horas Reuters Balanza comercial de Argentina registra superávit por 3.259 mln dlr en noviembre: INDEC</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_AQN2MYND9:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_AQN2MYND9:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_AQN2MYND9:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters Desempleo de Argentina sube a 8,3% en tercer trimestre: INDEC</title>
+      <title>hace 20 horas Reuters Desempleo de Argentina sube a 8,3% en tercer trimestre: INDEC</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_S0N475019:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_S0N475019:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_S0N475019:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters Banco Central de Colombia sube tasa de referencia a 12,50%</title>
+      <title>hace 21 horas Reuters Banco Central de Colombia sube tasa de referencia a 12,50%</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0L1:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0L1:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0L1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 16 horas Reuters Banco Central de Colombia incrementa tasa de interés a 12,50%</title>
+      <title>hace 21 horas Reuters Banco Central de Colombia incrementa tasa de interés a 12,50%</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_S0N44301E:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_S0N44301E:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_S0N44301E:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 17 horas Reuters Banco central peruano reduce crecimiento económico y espera mayor inflación en 2026 por El Niño</title>
+      <title>ayer Reuters Banco central peruano reduce crecimiento económico y espera mayor inflación en 2026 por El Niño</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0OK:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0OK:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0OK:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 17 horas Reuters UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes</title>
+      <title>ayer Reuters UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z4:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z4:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 18 horas Reuters Centros de datos en Brasil enfrentan pérdida de inversiones de 15.000 millones de dólares por retrasos en incentivos fiscales</title>
+      <title>ayer Reuters Centros de datos en Brasil enfrentan pérdida de inversiones de 15.000 millones de dólares por retrasos en incentivos fiscales</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z7:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z7:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0Z7:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 18 horas Reuters Banco central peruano reduce crecimiento estimado para este año a 3,0% por mayor impacto de El Niño</title>
+      <title>ayer Reuters Banco central peruano reduce crecimiento estimado para este año a 3,0% por mayor impacto de El Niño</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0GN:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0GN:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0GN:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 18 horas Reuters La confianza de los consumidores estadounidenses mejora en diciembre, pero persisten las preocupaciones por la inflación</title>
+      <title>ayer Reuters La confianza de los consumidores estadounidenses mejora en diciembre, pero persisten las preocupaciones por la inflación</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1BQ:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1BQ:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1BQ:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 18 horas Reuters CDC de EEUU informa de 22 muertes relacionadas con el sarampión en 2026</title>
+      <title>ayer Reuters CDC de EEUU informa de 22 muertes relacionadas con el sarampión en 2026</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0YB:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0YB:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0YB:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 18 horas Reuters Williams, de la Fed, dice que inflación de demanda exige más restricción monetaria: CNBC</title>
+      <title>ayer Reuters Williams, de la Fed, dice que inflación de demanda exige más restricción monetaria: CNBC</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X5:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X5:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X5:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 19 horas Reuters Actividad económica de Colombia se desacelera en octubre</title>
+      <title>ayer Reuters Actividad económica de Colombia se desacelera en octubre</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0XG:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0XG:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0XG:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 19 horas Reuters Confianza de los consumidores estadounidenses mejora en diciembre</title>
+      <title>ayer Reuters Confianza de los consumidores estadounidenses mejora en diciembre</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X6:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X6:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0X6:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 19 horas Reuters Williams, de la Fed, afirma que la inflación impulsada por la demanda exige una política monetaria más restrictiva - CNBC</title>
+      <title>ayer Reuters Williams, de la Fed, afirma que la inflación impulsada por la demanda exige una política monetaria más restrictiva - CNBC</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T17K:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T17K:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T17K:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 20 horas Reuters Déficit por cuenta corriente EEUU se amplía en tercer trimestre, gasto en IA impulsa importaciones</title>
+      <title>ayer Reuters Déficit por cuenta corriente EEUU se amplía en tercer trimestre, gasto en IA impulsa importaciones</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VJ:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VJ:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VJ:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 20 horas Reuters Rusia considera prorrogar exención aranceles a exportación de cereales hasta primer trimestre de 2027: ministra</title>
+      <title>ayer Reuters Rusia considera prorrogar exención aranceles a exportación de cereales hasta primer trimestre de 2027: ministra</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VF:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VF:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0VF:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 20 horas Reuters Williams de Fed dice inflación impulsada por la demanda exige política monetaria más restrictiva: CNBC</title>
+      <title>ayer Reuters Williams de Fed dice inflación impulsada por la demanda exige política monetaria más restrictiva: CNBC</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0UP:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0UP:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0UP:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 21 horas Europa Press Red.es selecciona a 50 empresas tecnológicas para el Pabellón de España en el MWC 2027</title>
+      <title>ayer Europa Press Red.es selecciona a 50 empresas tecnológicas para el Pabellón de España en el MWC 2027</title>
       <link>https://es.tradingview.com/news/europapress:094b47e2e09cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/europapress:094b47e2e09cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:094b47e2e09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 21 horas Reuters Las proyecciones del BCE apuntan a un aterrizaje suave de la inflación, según Wunsch</title>
+      <title>ayer Reuters Las proyecciones del BCE apuntan a un aterrizaje suave de la inflación, según Wunsch</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0TM:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0TM:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0TM:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 21 horas Reuters Directorio del Banco Central de Colombia inicia última reunión del año, con dilema entre subir o dejar estable tasa de interés</title>
+      <title>ayer Reuters Directorio del Banco Central de Colombia inicia última reunión del año, con dilema entre subir o dejar estable tasa de interés</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47R0WJ:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47R0WJ:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47R0WJ:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>S hace 21 horas Reuters Las bolsas registran resultados mixtos ante la persistencia de las preocupaciones sobre la IA; el BCE y el Banco de Japón impulsan brevemente el euro y el yen</title>
+      <title>S ayer Reuters Las bolsas registran resultados mixtos ante la persistencia de las preocupaciones sobre la IA; el BCE y el Banco de Japón impulsan brevemente el euro y el yen</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0YA:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0YA:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0YA:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 21 horas Europa Press Margarita Delgado pide revisar la regulación bancaria ante la aplicación laxa de Basilea III en EEUU</title>
+      <title>ayer Europa Press Margarita Delgado pide revisar la regulación bancaria ante la aplicación laxa de Basilea III en EEUU</title>
       <link>https://es.tradingview.com/news/europapress:34ce42b9209cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/europapress:34ce42b9209cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:34ce42b9209cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Europa Press El Anuario del Euro insta a Europa a aprovechar sus recursos para recuperar competitividad y autonomía</title>
       <link>https://es.tradingview.com/news/europapress:caffc469409cd:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/europapress:caffc469409cd:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:caffc469409cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>ayer Reuters Las corredurías de Wall Street reorientan sus previsiones sobre la subida de tasas del Banco de Inglaterra a febrero</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0VB:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0VB:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T0VB:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ayer Reuters Los principales bancos centrales entran en 2027 con distintos ritmos de alza de tasas</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Principales proveedores ﻿ ﻿</title>
       <link>https://es.tradingview.com/news/top-providers/reuters/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/top-providers/reuters/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/top-providers/reuters/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 9 horas Reuters Amazon planea respaldar el proyecto nuclear de Vistra en Pensilvania - Bloomberg News</title>
+      <title>hace 14 horas Reuters Amazon planea respaldar el proyecto nuclear de Vistra en Pensilvania - Bloomberg News</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U007:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U007:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47U007:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas Reuters Cornerstone, respaldada por CD&amp;R, se declara en quiebra; prevé una reducción de la deuda de 4.5 mil millones de dólares</title>
+      <title>hace 16 horas Reuters Cornerstone, respaldada por CD&amp;R, prevé declararse en quiebra; prevé una reducción de la deuda de 4.5 mil millones de dólares</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1W3:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1W3:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1W3:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 11 horas Reuters Las acciones del cannabis caen mientras un juez de la DEA insta a que la marihuana recreativa permanezca en la misma clasificación</title>
+      <title>hace 16 horas Reuters Las acciones del cannabis caen mientras un juez de la DEA insta a que la marihuana recreativa permanezca en la misma clasificación</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VY:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VY:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VY:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 12 horas Reuters Diagonal Therapeutics solicita una OPI en EEUU, sumándose a la ola de salidas a bolsa de biotecnológicas</title>
+      <title>hace 17 horas Reuters Diagonal Therapeutics solicita una OPI en EEUU, sumándose a la ola de salidas a bolsa de biotecnológicas</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VE:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VE:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1VE:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 12 horas Reuters Chilena SQM dice Moody´s recortó calificación de deuda senior no garantizada a Baa2, desde Baa1</title>
+      <title>hace 17 horas Reuters Chilena SQM dice Moody´s recortó calificación de deuda senior no garantizada a Baa2, desde Baa1</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T17G:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T17G:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T17G:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 12 horas Reuters Quest Diagnostics afirma que más de 2 millones de personas se vieron afectadas por la filtración de datos de octubre</title>
+      <title>hace 18 horas Reuters Quest Diagnostics afirma que más de 2 millones de personas se vieron afectadas por la filtración de datos de octubre</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1UK:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1UK:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1UK:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Las acciones cierran al alza por tercer día consecutivo, pero Micron lastra el repunte del sector de los chips</title>
+      <title>hace 18 horas Reuters Las acciones cierran al alza por tercer día consecutivo, pero Micron lastra el repunte del sector de los chips</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1U5:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1U5:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1U5:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Trump afirma que se comunica con Huang, de Nvidia, a través de representantes</title>
+      <title>hace 18 horas Reuters Trump afirma que se comunica con Huang, de Nvidia, a través de representantes</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TU:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TU:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TU:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Las acciones estadounidenses repuntan gracias al fuerte impulso del sector tecnológico</title>
+      <title>hace 18 horas Reuters Las acciones estadounidenses repuntan gracias al fuerte impulso del sector tecnológico</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TO:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TO:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TO:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Bumble recurre a un préstamo de crédito privado de 300 millones de dólares para excluirse de bolsa - Bloomberg News</title>
+      <title>hace 18 horas Reuters Bumble recurre a un préstamo de crédito privado de 300 millones de dólares para excluirse de bolsa - Bloomberg News</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TK:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TK:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1TK:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Trump afirma que le gustaría despedir a Lisa Cook, de la Reserva Federal</title>
+      <title>hace 18 horas Reuters Trump afirma que le gustaría despedir a Lisa Cook, de la Reserva Federal</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1SY:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1SY:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1SY:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Peso mexicano supera 20 por dólar ante desarme de posiciones carry trade</title>
+      <title>hace 18 horas Reuters Peso mexicano supera 20 por dólar ante desarme de posiciones carry trade</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VY:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VY:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VY:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Wall Street sube por tercer día, pero Micron frena el repunte del sector de los chips</title>
+      <title>hace 18 horas Reuters Wall Street sube por tercer día, pero Micron frena el repunte del sector de los chips</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T15M:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T15M:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T15M:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters Las acciones suben por tercer día consecutivo, pero Micron frena el repunte del sector de los chips</title>
+      <title>hace 18 horas Reuters Las acciones suben por tercer día consecutivo, pero Micron frena el repunte del sector de los chips</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1RS:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1RS:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1RS:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 13 horas Reuters El yen cae tras esperada alza de tasas del BOJ, el dólar anota su mejor racha desde 2023</title>
+      <title>hace 19 horas Reuters El yen cae tras esperada alza de tasas del BOJ, el dólar anota su mejor racha desde 2023</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VL:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VL:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0VL:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters El Departamento de Justicia intentó interrogar a un funcionario del Departamento de Comercio sobre su papel en la investigación sobre el contrabando de chips de Nvidia</title>
+      <title>hace 19 horas Reuters El Departamento de Justicia intentó interrogar a un funcionario del Departamento de Comercio sobre su papel en la investigación sobre el contrabando de chips de Nvidia</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QV:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QV:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QV:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters Monedas cotizan mixtas y peso mexicano se afianza en las 20 unidades por dólar</title>
+      <title>hace 19 horas Reuters Monedas cotizan mixtas y peso mexicano se afianza en las 20 unidades por dólar</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0UK:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0UK:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L2N47T0UK:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters Citi fue engañada por su personal para aceptar a un cliente propiedad de un banco sancionado, según alega EEUU - FT</title>
+      <title>hace 19 horas Reuters Citi fue engañada por su personal para aceptar a un cliente propiedad de un banco sancionado, según alega EEUU - FT</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QB:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QB:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1QB:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters Brasil prevé un crecimiento más moderado del área de soja en los próximos 10 años</title>
+      <title>hace 19 horas Reuters Brasil prevé un crecimiento más moderado del área de soja en los próximos 10 años</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T150:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T150:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T150:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters Las acciones suben en un repunte generalizado, pero la advertencia de Micron lastra al sector de los semiconductores</title>
+      <title>hace 19 horas Reuters Las acciones suben en un repunte generalizado, pero la advertencia de Micron lastra al sector de los semiconductores</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1PW:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1PW:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1PW:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters Rendimiento de bonos EEUU sube mientras operadores evalúan la trayectoria de tasas de la Fed</title>
+      <title>hace 19 horas Reuters Rendimiento de bonos EEUU sube mientras operadores evalúan la trayectoria de tasas de la Fed</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T146:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T146:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T146:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 14 horas Reuters La EPA de EEUU aprueba definitivamente una normativa que flexibiliza los requisitos para los camiones pesados establecidos durante la era Biden</title>
+      <title>hace 20 horas Reuters La EPA de EEUU aprueba definitivamente una normativa que flexibiliza los requisitos para los camiones pesados establecidos durante la era Biden</title>
       <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1OV:0/</link>
       <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1OV:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:54:48 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47T1OV:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>hace 15 horas Reuters Juez español archiva, por el momento, investigación a venezolano Betancourt por falta de testimonio</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 15 horas Reuters La soja sube ante la preocupación por el clima en Brasil, trigo y maíz mixtos</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/</guid>
-      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Aumentan el dolor y la ira mientras asciende a 50 el número de muertos tras explosión en mina de India</title>
+      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47U035:0/</link>
+      <guid isPermaLink="false">tag:reuters.com,2026:newsml_L6N47U035:0</guid>
+      <pubDate>Sat, 19 Dec 2026 13:55:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; Reuters&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NSE:COALINDIA&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47U035:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Reuters</author>
+      <category>Reuters</category>
+      <category>NSE:COALINDIA</category>
     </item>
     <item>
       <title>Antolin mejora la oferta a sus bonistas y cierra la reestructuración de su deuda</title>
@@ -890,16 +921,6 @@
       <category>BME:BBVA</category>
     </item>
     <item>
-      <title>Datos clave: APP ofrece $1.5 mil millones por Criteo, eleva la autorización de recompra a $3.6 mil millones y genera unos $1.4 mil millones de flujo de caja libre en el tercer trimestre</title>
-      <link>https://es.tradingview.com/news/tradingview:f5bb7584a55f1:0/</link>
-      <guid isPermaLink="false">tradingview:f5bb7584a55f1:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:APP&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:f5bb7584a55f1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:APP</category>
-    </item>
-    <item>
       <title>Datos clave: ASYS registra ventas de $23.9 millones en el cuarto trimestre; la IA impulsa los pedidos, persiste la incertidumbre sobre la demanda de 2028 y podría lanzar un horno en el ejercicio 2028</title>
       <link>https://es.tradingview.com/news/tradingview:c33e5d968ce30:0/</link>
       <guid isPermaLink="false">tradingview:c33e5d968ce30:0</guid>
@@ -908,6 +929,16 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>NASDAQ:ASYS</category>
+    </item>
+    <item>
+      <title>Datos clave: Accionistas de Fusemachines declaran participaciones pasivas del 36.48% y podrían venderlas; la empresa lanza herramientas de análisis</title>
+      <link>https://es.tradingview.com/news/tradingview:7a14a903f8b5b:0/</link>
+      <guid isPermaLink="false">tradingview:7a14a903f8b5b:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:FUSE&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:7a14a903f8b5b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:FUSE</category>
     </item>
     <item>
       <title>Datos clave: Akzo Nobel pone fin a las negociaciones, evalúa vender su negocio de recubrimientos solo a firmas de capital privado y sale de Rusia mediante una venta</title>
@@ -930,14 +961,24 @@
       <category>NASDAQ:AAPL</category>
     </item>
     <item>
-      <title>Datos clave: Bouygues Telecom firma un acuerdo de €20.35 mil millones por SFR y NEXEN-EPR2 firma un contrato de unos €12 mil millones con EDF</title>
-      <link>https://es.tradingview.com/news/tradingview:255d4b2612941:0/</link>
-      <guid isPermaLink="false">tradingview:255d4b2612941:0</guid>
+      <title>Datos clave: Block acuerda un acuerdo por prevención del lavado de dinero; la ganancia bruta de Cash App subió un 27% y la empresa solicita una licencia bancaria</title>
+      <link>https://es.tradingview.com/news/tradingview:7a8b8583e908b:0/</link>
+      <guid isPermaLink="false">tradingview:7a8b8583e908b:0</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; EURONEXT:EN&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:255d4b2612941:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:XYZ&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:7a8b8583e908b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
       <author>TradingView</author>
       <category>TradingView</category>
-      <category>EURONEXT:EN</category>
+      <category>NYSE:XYZ</category>
+    </item>
+    <item>
+      <title>Datos clave: CSG recorta sus proyecciones, obtiene un pedido de Letonia por casi €160 millones y enfrenta una interrupción del suministro por un terremoto</title>
+      <link>https://es.tradingview.com/news/tradingview:8f9eeb4c4949b:0/</link>
+      <guid isPermaLink="false">tradingview:8f9eeb4c4949b:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; EURONEXT:CSG&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:8f9eeb4c4949b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>EURONEXT:CSG</category>
     </item>
     <item>
       <title>Datos clave: CVC prepara una oferta por Verisure y se acerca a la venta del 10% de Exolum por unos €700 millones</title>
@@ -948,16 +989,6 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>EURONEXT:CVC</category>
-    </item>
-    <item>
-      <title>Datos clave: Citi recorta su pronóstico para LVMH; la caída de visitantes de alto gasto perjudica las ventas de ropa y bolsos</title>
-      <link>https://es.tradingview.com/news/tradingview:a14b65f78ae2f:0/</link>
-      <guid isPermaLink="false">tradingview:a14b65f78ae2f:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; EURONEXT:MC&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:a14b65f78ae2f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>EURONEXT:MC</category>
     </item>
     <item>
       <title>Datos clave: Citi redujo el precio objetivo de Strategy a $105; sus tenencias alcanzaron 853,500 BTC y el efectivo aumentó un 7.5%</title>
@@ -1000,16 +1031,6 @@
       <category>LSE:DCC</category>
     </item>
     <item>
-      <title>Datos clave: David E. Lazar renuncia de inmediato a sus cargos en Aterian y William H. Crampton es nombrado presidente del consejo</title>
-      <link>https://es.tradingview.com/news/tradingview:478a58e01a6d1:0/</link>
-      <guid isPermaLink="false">tradingview:478a58e01a6d1:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:ATER&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:478a58e01a6d1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:ATER</category>
-    </item>
-    <item>
       <title>Datos clave: ELDN fija el precio de una oferta de $110 millones y asegura hasta $20 millones de Breakthrough T1D</title>
       <link>https://es.tradingview.com/news/tradingview:8ffe78b729591:0/</link>
       <guid isPermaLink="false">tradingview:8ffe78b729591:0</guid>
@@ -1028,6 +1049,46 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>NASDAQ:FWDI</category>
+    </item>
+    <item>
+      <title>Datos clave: Fortinet subió un 8.76%; Wells Fargo mantuvo su calificación de infraponderar y elevó el precio objetivo a $145</title>
+      <link>https://es.tradingview.com/news/tradingview:3b8fa4023e73f:0/</link>
+      <guid isPermaLink="false">tradingview:3b8fa4023e73f:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:FTNT&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:3b8fa4023e73f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:FTNT</category>
+    </item>
+    <item>
+      <title>Datos clave: Freedom cayó tras las acusaciones de fraude de la SEC; Robbins Geller investiga posibles infracciones</title>
+      <link>https://es.tradingview.com/news/tradingview:dabf3690ddfa2:0/</link>
+      <guid isPermaLink="false">tradingview:dabf3690ddfa2:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:FRHC&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:dabf3690ddfa2:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:FRHC</category>
+    </item>
+    <item>
+      <title>Datos clave: Hims incorpora Glemway, con envíos previstos para enero, y lanza medicamentos no aprobados para la disfunción eréctil</title>
+      <link>https://es.tradingview.com/news/tradingview:173f2db8a19d8:0/</link>
+      <guid isPermaLink="false">tradingview:173f2db8a19d8:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:HIMS&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:173f2db8a19d8:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NYSE:HIMS</category>
+    </item>
+    <item>
+      <title>Datos clave: ICE cierra una adquisición y prevé un crecimiento del EPS y ahorros; Países Bajos aprueba su servicio de trazabilidad</title>
+      <link>https://es.tradingview.com/news/tradingview:820894fb43dfb:0/</link>
+      <guid isPermaLink="false">tradingview:820894fb43dfb:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:ICE&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:820894fb43dfb:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NYSE:ICE</category>
     </item>
     <item>
       <title>Datos clave: ING busca adquisiciones en España, destaca oportunidades de crecimiento y su oferta fallida por Cetelem, y planea atender a pequeñas empresas en 2027</title>
@@ -1050,34 +1111,14 @@
       <category>EURONEXT:KER</category>
     </item>
     <item>
-      <title>Datos clave: La oferta por IMB incluye una prima del 40.1%; Framtiden pidió exigir £52 o rechazarla; se fijó un plazo para Altria</title>
-      <link>https://es.tradingview.com/news/tradingview:46d253c70732b:0/</link>
-      <guid isPermaLink="false">tradingview:46d253c70732b:0</guid>
+      <title>Datos clave: La cotización condicional de DARE exige captar capital para 2026 y cumplir el precio mínimo de $1 para 2027</title>
+      <link>https://es.tradingview.com/news/tradingview:160cdde989c1a:0/</link>
+      <guid isPermaLink="false">tradingview:160cdde989c1a:0</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; LSE:IMB&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:46d253c70732b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:DARE&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:160cdde989c1a:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
       <author>TradingView</author>
       <category>TradingView</category>
-      <category>LSE:IMB</category>
-    </item>
-    <item>
-      <title>Datos clave: La participación de iShares Trust en ADTRAN subió al 4.36%; BlackRock declaró una participación del 9.51% en derechos de voto</title>
-      <link>https://es.tradingview.com/news/tradingview:899739b5c47e3:0/</link>
-      <guid isPermaLink="false">tradingview:899739b5c47e3:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:ADTN&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:899739b5c47e3:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:ADTN</category>
-    </item>
-    <item>
-      <title>Datos clave: La venta de Spero activa un pago de $50.756 millones; Maxim inicia cobertura con recomendación de compra y precio objetivo de $4</title>
-      <link>https://es.tradingview.com/news/tradingview:80a2e5aaa575f:0/</link>
-      <guid isPermaLink="false">tradingview:80a2e5aaa575f:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SPRO&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:80a2e5aaa575f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:SPRO</category>
+      <category>NASDAQ:DARE</category>
     </item>
     <item>
       <title>Datos clave: Las ventas comerciales de Palantir superaron por primera vez a las gubernamentales; JPMorgan fijó un precio objetivo de $262</title>
@@ -1100,44 +1141,14 @@
       <category>NASDAQ:CRWV</category>
     </item>
     <item>
-      <title>Datos clave: Los LizzieSat de SIDU superan las pruebas para la misión de 2027; se espera el Fortis VPX en 2027</title>
-      <link>https://es.tradingview.com/news/tradingview:8865022fd80e0:0/</link>
-      <guid isPermaLink="false">tradingview:8865022fd80e0:0</guid>
+      <title>Datos clave: Las ventas de Darden superaron las expectativas, pero el EPS quedó por debajo; recompró acciones y nombró a Uber Eats socio exclusivo</title>
+      <link>https://es.tradingview.com/news/tradingview:54999f67dccd8:0/</link>
+      <guid isPermaLink="false">tradingview:54999f67dccd8:0</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SIDU&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:8865022fd80e0:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:DRI&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:54999f67dccd8:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
       <author>TradingView</author>
       <category>TradingView</category>
-      <category>NASDAQ:SIDU</category>
-    </item>
-    <item>
-      <title>Datos clave: Los ingresos de Robinhood subieron un 12%; solicita una licencia bancaria y Rothera alcanzó un ritmo de ingresos de $100 millones</title>
-      <link>https://es.tradingview.com/news/tradingview:4690329dc7739:0/</link>
-      <guid isPermaLink="false">tradingview:4690329dc7739:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:HOOD&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:4690329dc7739:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:HOOD</category>
-    </item>
-    <item>
-      <title>Datos clave: Los ingresos de Scholastic suben un 4% en el segundo trimestre; la compañía compró Cottage Door Press y los ingresos de Educación cayeron un 13.7%</title>
-      <link>https://es.tradingview.com/news/tradingview:73cd6039de47f:0/</link>
-      <guid isPermaLink="false">tradingview:73cd6039de47f:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SCHL&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:73cd6039de47f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:SCHL</category>
-    </item>
-    <item>
-      <title>Datos clave: Accionistas de Fusemachines declaran participaciones pasivas del 36.48% y podrían venderlas; la empresa lanza herramientas de análisis</title>
-      <link>https://es.tradingview.com/news/tradingview:7a14a903f8b5b:0/</link>
-      <guid isPermaLink="false">tradingview:7a14a903f8b5b:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:FUSE&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:7a14a903f8b5b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NASDAQ:FUSE</category>
+      <category>NYSE:DRI</category>
     </item>
     <item>
       <title>Datos clave: Aprueban Glemway de Novo Nordisk; LifeMD fija un precio de $149 y Hims &amp; Hers lo ofrece</title>
@@ -1188,16 +1199,6 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>TSX:BB</category>
-    </item>
-    <item>
-      <title>Datos clave: Block acuerda un acuerdo por prevención del lavado de dinero; la ganancia bruta de Cash App subió un 27% y la empresa solicita una licencia bancaria</title>
-      <link>https://es.tradingview.com/news/tradingview:7a8b8583e908b:0/</link>
-      <guid isPermaLink="false">tradingview:7a8b8583e908b:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:XYZ&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:7a8b8583e908b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NYSE:XYZ</category>
     </item>
     <item>
       <title>Datos clave: CVS reorganiza sus negocios de salud y venta minorista; JPMorgan fija un precio objetivo de $118 y recomienda sus acciones</title>
@@ -1290,16 +1291,6 @@
       <category>NYSE:F</category>
     </item>
     <item>
-      <title>Datos clave: Hims incorpora Glemway, con envíos previstos para enero, y lanza medicamentos no aprobados para la disfunción eréctil</title>
-      <link>https://es.tradingview.com/news/tradingview:173f2db8a19d8:0/</link>
-      <guid isPermaLink="false">tradingview:173f2db8a19d8:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:HIMS&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:173f2db8a19d8:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NYSE:HIMS</category>
-    </item>
-    <item>
       <title>Datos clave: La apelación de Tesla se estanca; la UE aprueba FSD supervisado y se suspenden operaciones de taxis tras un accidente</title>
       <link>https://es.tradingview.com/news/tradingview:43935e519db9e:0/</link>
       <guid isPermaLink="false">tradingview:43935e519db9e:0</guid>
@@ -1318,16 +1309,6 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>NYSE:TOL</category>
-    </item>
-    <item>
-      <title>Datos clave: Las ventas de Darden superaron las expectativas, pero el EPS quedó por debajo; recompró acciones y nombró a Uber Eats socio exclusivo</title>
-      <link>https://es.tradingview.com/news/tradingview:54999f67dccd8:0/</link>
-      <guid isPermaLink="false">tradingview:54999f67dccd8:0</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NYSE:DRI&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:54999f67dccd8:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>TradingView</author>
-      <category>TradingView</category>
-      <category>NYSE:DRI</category>
     </item>
     <item>
       <title>Datos clave: Las ventas de Dollar General suben un 4.5%; recibe una mejora de recomendación a comprar y planea 4,725 proyectos, aproximadamente un 90% de remodelaciones</title>
@@ -1416,6 +1397,29 @@
       <author>TradingView</author>
       <category>TradingView</category>
       <category>BME:IDR</category>
+    </item>
+    <item>
+      <title>“En 2027 habrá mucha diferencia entre la inversión pasiva y la activa; vemos oportunidades en eléctricas, sanidad y dividendos”</title>
+      <link>https://es.tradingview.com/news/estrategiasdeinversion:51d5d609209cd:0/</link>
+      <guid isPermaLink="false">estrategiasdeinversion:51d5d609209cd:0</guid>
+      <pubDate>Sat, 19 Dec 2026 05:10:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; Estrategias de Inversión&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; BME:IBC, BME:REP, BME:CABK, BME:TEF&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/estrategiasdeinversion:51d5d609209cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Estrategias de Inversión</author>
+      <category>Estrategias de Inversión</category>
+      <category>BME:IBC</category>
+      <category>BME:REP</category>
+      <category>BME:CABK</category>
+      <category>BME:TEF</category>
+    </item>
+    <item>
+      <title>Cuando proteger ya no es suficiente y la prioridad es garantizar la continuidad del negocio</title>
+      <link>https://es.tradingview.com/news/estrategiasdeinversion:1eff8e58d09cd:0/</link>
+      <guid isPermaLink="false">estrategiasdeinversion:1eff8e58d09cd:0</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; Estrategias de Inversión&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; EURONEXT:ORA&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/estrategiasdeinversion:1eff8e58d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Estrategias de Inversión</author>
+      <category>Estrategias de Inversión</category>
+      <category>EURONEXT:ORA</category>
     </item>
     <item>
       <title>Santander comienza a dar señales de deterioro del crédito en México</title>
@@ -1608,15 +1612,6 @@
       <category>Europa Press</category>
       <category>BME:ITX</category>
       <category>BME:ENG</category>
-    </item>
-    <item>
-      <title>Abanca abonará un dividendo de 0,036 euros brutos por acción el próximo 23 de diciembre</title>
-      <link>https://es.tradingview.com/news/europapress:2179a9c3809cd:0/</link>
-      <guid isPermaLink="false">europapress:2179a9c3809cd:0</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:54 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; Europa Press&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:2179a9c3809cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-      <author>Europa Press</author>
-      <category>Europa Press</category>
     </item>
     <item>
       <title>El Ibex 35 recupera los 18.900 puntos (+0,41%) en la última 'cuádruple hora bruja' del año</title>
@@ -2509,6 +2504,182 @@
       <category>NASDAQ:OPENAI</category>
       <category>NASDAQ:ANTHROPIC</category>
       <category>TVC:IXIC</category>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: D-Wave vende un sistema cuántico de puertas por $15 millones y obtiene una subvención de $1.6 millones de la NSF</title>
+      <link>https://es.tradingview.com/news/tradingview:56953053f5f61:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:56953053f5f61:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:56953053f5f61:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: Instan a STUB a retirar los cambios en el arbitraje; las condiciones añaden una tarifa de $225 y una espera de 90 días</title>
+      <link>https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:04d709f18a6a4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: JPMorgan prevé costos de $116 mil millones a $117 mil millones, apunta a implantar cifrado en julio de 2027 y planea una venta en Rusia</title>
+      <link>https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:4311b5c242a2f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: Las ventas de Broadcom aumentan un 97% y las de chips de IA un 245%; divergen los precios objetivo y los chips personalizados ganan cuota</title>
+      <link>https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:0934d170fa7f2:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: Los ingresos de Qualcomm por teléfonos móviles cayeron un 26% y el EPS ajustado bajó un 28%; la empresa anunció recortes de empleo</title>
+      <link>https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:2d4ce278ace13:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 2 horas TradingView Datos clave: Los ingresos de SCWO suben un 83%; el pedido de Garney y la entrega a OC San dan lugar a sendas facturas</title>
+      <link>https://es.tradingview.com/news/tradingview:0368450c20f4d:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:0368450c20f4d:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:0368450c20f4d:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 11 horas TradingView El presidente de Agilon Health vendió acciones por más de $1.1 millones</title>
+      <link>https://es.tradingview.com/news/tradingview:593c30c176be3:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/tradingview:593c30c176be3:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:593c30c176be3:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>anteayer Cointelegraph Los hackers norcoreanos logran un botín récord de 8.000 millones de dólares; las OPV de IA podrían afectar a las criptomonedas: Asia Express</title>
+      <link>https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:7f2aa389d09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ayer Reuters Los principales bancos centrales entran en 2027 con distintos ritmos de alza de tasas</title>
+      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T0QL:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 15 horas Reuters Juez español archiva, por el momento, investigación a venezolano Betancourt por falta de testimonio</title>
+      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T13R:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>hace 15 horas Reuters La soja sube ante la preocupación por el clima en Brasil, trigo y maíz mixtos</title>
+      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/</link>
+      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:47:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47T140:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Datos clave: APP ofrece $1.5 mil millones por Criteo, eleva la autorización de recompra a $3.6 mil millones y genera unos $1.4 mil millones de flujo de caja libre en el tercer trimestre</title>
+      <link>https://es.tradingview.com/news/tradingview:f5bb7584a55f1:0/</link>
+      <guid isPermaLink="false">tradingview:f5bb7584a55f1:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:APP&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:f5bb7584a55f1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:APP</category>
+    </item>
+    <item>
+      <title>Datos clave: Citi recorta su pronóstico para LVMH; la caída de visitantes de alto gasto perjudica las ventas de ropa y bolsos</title>
+      <link>https://es.tradingview.com/news/tradingview:a14b65f78ae2f:0/</link>
+      <guid isPermaLink="false">tradingview:a14b65f78ae2f:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; EURONEXT:MC&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:a14b65f78ae2f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>EURONEXT:MC</category>
+    </item>
+    <item>
+      <title>Datos clave: David E. Lazar renuncia de inmediato a sus cargos en Aterian y William H. Crampton es nombrado presidente del consejo</title>
+      <link>https://es.tradingview.com/news/tradingview:478a58e01a6d1:0/</link>
+      <guid isPermaLink="false">tradingview:478a58e01a6d1:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:ATER&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:478a58e01a6d1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:ATER</category>
+    </item>
+    <item>
+      <title>Datos clave: La oferta por IMB incluye una prima del 40.1%; Framtiden pidió exigir £52 o rechazarla; se fijó un plazo para Altria</title>
+      <link>https://es.tradingview.com/news/tradingview:46d253c70732b:0/</link>
+      <guid isPermaLink="false">tradingview:46d253c70732b:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; LSE:IMB&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:46d253c70732b:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>LSE:IMB</category>
+    </item>
+    <item>
+      <title>Datos clave: La participación de iShares Trust en ADTRAN subió al 4.36%; BlackRock declaró una participación del 9.51% en derechos de voto</title>
+      <link>https://es.tradingview.com/news/tradingview:899739b5c47e3:0/</link>
+      <guid isPermaLink="false">tradingview:899739b5c47e3:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:ADTN&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:899739b5c47e3:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:ADTN</category>
+    </item>
+    <item>
+      <title>Datos clave: La venta de Spero activa un pago de $50.756 millones; Maxim inicia cobertura con recomendación de compra y precio objetivo de $4</title>
+      <link>https://es.tradingview.com/news/tradingview:80a2e5aaa575f:0/</link>
+      <guid isPermaLink="false">tradingview:80a2e5aaa575f:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SPRO&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:80a2e5aaa575f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:SPRO</category>
+    </item>
+    <item>
+      <title>Datos clave: Los LizzieSat de SIDU superan las pruebas para la misión de 2027; se espera el Fortis VPX en 2027</title>
+      <link>https://es.tradingview.com/news/tradingview:8865022fd80e0:0/</link>
+      <guid isPermaLink="false">tradingview:8865022fd80e0:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SIDU&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:8865022fd80e0:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:SIDU</category>
+    </item>
+    <item>
+      <title>Datos clave: Los ingresos de Robinhood subieron un 12%; solicita una licencia bancaria y Rothera alcanzó un ritmo de ingresos de $100 millones</title>
+      <link>https://es.tradingview.com/news/tradingview:4690329dc7739:0/</link>
+      <guid isPermaLink="false">tradingview:4690329dc7739:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:HOOD&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:4690329dc7739:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:HOOD</category>
+    </item>
+    <item>
+      <title>Datos clave: Los ingresos de Scholastic suben un 4% en el segundo trimestre; la compañía compró Cottage Door Press y los ingresos de Educación cayeron un 13.7%</title>
+      <link>https://es.tradingview.com/news/tradingview:73cd6039de47f:0/</link>
+      <guid isPermaLink="false">tradingview:73cd6039de47f:0</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; TradingView&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Valores relacionados:&lt;/strong&gt; NASDAQ:SCHL&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/tradingview:73cd6039de47f:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>TradingView</author>
+      <category>TradingView</category>
+      <category>NASDAQ:SCHL</category>
+    </item>
+    <item>
+      <title>Abanca abonará un dividendo de 0,036 euros brutos por acción el próximo 23 de diciembre</title>
+      <link>https://es.tradingview.com/news/europapress:2179a9c3809cd:0/</link>
+      <guid isPermaLink="false">europapress:2179a9c3809cd:0</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:54 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Fuente:&lt;/strong&gt; Europa Press&lt;/p&gt;&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:2179a9c3809cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
+      <author>Europa Press</author>
+      <category>Europa Press</category>
     </item>
     <item>
       <title>hace 7 minutos TradingView Stifel inicia la cobertura de AN2 Therapeutics con «compra» y fija un precio objetivo de $11</title>
@@ -25521,153 +25692,6 @@
       <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:4bad8bef609cd:0/</guid>
       <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
       <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:4bad8bef609cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ayer Cointelegraph El precio de Bitcoin podría caer por debajo de los 53.000 dólares si se repite la historia del mercado bajista</title>
-      <link>https://es.tradingview.com/news/cointelegraph:fcf7cfaeb09cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/cointelegraph:fcf7cfaeb09cd:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/cointelegraph:fcf7cfaeb09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas Reuters El déficit por cuenta corriente de Brasil en octubre supera las estimaciones</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770R1:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770R1:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770R1:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 2 horas Cinco Dias Los conflictos en Ormuz, el Mar Rojo y el mar Negro congelan el transporte marítimo y elevan el coste de la vida a nivel global</title>
-      <link>https://es.tradingview.com/news/moodys:c26c15a133086:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/moodys:c26c15a133086:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:c26c15a133086:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 3 horas Europa Press Los expertos prevén que España crezca un 2,5% en 2026 y modere su ritmo al 2% en 2027</title>
-      <link>https://es.tradingview.com/news/europapress:6ff9ebf9009cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/europapress:6ff9ebf9009cd:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:6ff9ebf9009cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 3 horas Finanzas.com El euríbor hoy: la segunda caída consecutiva acerca la tasa al 3,3 %</title>
-      <link>https://es.tradingview.com/news/finanzas:131edda3309cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/finanzas:131edda3309cd:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/finanzas:131edda3309cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 3 horas Cinco Dias Casi la mitad del PIB europeo depende de sectores que reclaman mayor protección frente a las falsificaciones</title>
-      <link>https://es.tradingview.com/news/moodys:07879086df197:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/moodys:07879086df197:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:07879086df197:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 4 horas Reuters Las restricciones estadounidenses sobre los chips frenarán la inversión en centros de datos en Asia, según Fitch</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770O4:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770O4:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770O4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 4 horas Europa Press Las diferencias entre los líderes europeos alejan la posibilidad de cerrar el presupuesto en la cumbre</title>
-      <link>https://es.tradingview.com/news/europapress:f790cb7b309cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/europapress:f790cb7b309cd:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/europapress:f790cb7b309cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 6 horas Reuters DATOS MACRO- La oferta monetaria M3 de la eurozona sube un 3,6​​%​​​​​​​​​​​​​​​​​​​​​​ en octubre</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770ID:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770ID:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770ID:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 6 horas Reuters La UE acuerda con los países del CPTPP un mecanismo de alerta temprana para cadenas de suministro</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770IL:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770IL:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770IL:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 7 horas Reuters La UE rechaza de plano la nueva medida arancelaria de EEUU, dice el comisario de Comercio</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770FZ:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770FZ:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770FZ:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 7 horas Reuters El reparto desigual de la prosperidad económica, un factor de peso en las elecciones en España</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770F4:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770F4:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770F4:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 7 horas Reuters La palma sube ante propuesta de Indonesia de aplicar nuevo impuesto a la exportación</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EC:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EC:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EC:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 8 horas Reuters Un miembro del Banco de Japón apunta a la posibilidad de subidas de tasas a un ritmo más rápido</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EE:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EE:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770EE:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 8 horas Reuters DATOS MACRO- Índice alemán de confianza consumidor GFK ​​​​​​​​​sube a​​​​​​ -30,2​ en diciembre​​</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770AT:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770AT:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N4770AT:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 8 horas Reuters Los líderes de la UE debaten el presupuesto a 2034 y la financiación para Ucrania</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770CL:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770CL:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L6N4770CL:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 9 horas El Economista La banca española recibirá un golpe de hasta 600 millones con las nuevas exigencias de reservas de capital del BCE</title>
-      <link>https://es.tradingview.com/news/moodys:a6c99cc24914c:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/moodys:a6c99cc24914c:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:a6c99cc24914c:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 9 horas El Economista Las propuestas electorales de los partidos políticos en energía: del cierre nuclear a la bajada de impuestos</title>
-      <link>https://es.tradingview.com/news/moodys:c9a49b3c88a89:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/moodys:c9a49b3c88a89:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/moodys:c9a49b3c88a89:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 9 horas Estrategias de Inversión La compraventa de viviendas se hunde un 13,4% ¿fin de la fiesta?</title>
-      <link>https://es.tradingview.com/news/estrategiasdeinversion:e5098659e09cd:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/estrategiasdeinversion:e5098659e09cd:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/estrategiasdeinversion:e5098659e09cd:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 11 horas Reuters Vietnam busca un acuerdo comercial con EEUU ante la amenaza que suponen los aranceles para las exportaciones de ropa y calzado</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47704L:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47704L:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47704L:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>hace 12 horas Reuters Taiwán afirma que confía en mantener los aranceles acordados previamente con EEUU</title>
-      <link>https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47702G:0/</link>
-      <guid isPermaLink="false">https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47702G:0/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:19:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://es.tradingview.com/news/reuters.com,2026:newsml_L5N47702G:0/"&gt;Abrir noticia en TradingView&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
